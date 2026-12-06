@@ -8,10 +8,9 @@ media consumed, screen brightness or caffeine intake?
 3. Among people with high screen brightness, is fatigue different for filter users and non-users?
 
 # Project repo
-/notebooks - Contains the Jupyter notebooks and the code used to conduct the research.
-/data - Contains the original raw data, train and test data and target data.
-visualization_report_final.docx - IEEE-styled formal report of the project.
-presentation.pptx - PowerPoint presentation of the project.
+- /notebooks - Contains the Jupyter notebooks and the code used to conduct the research.
+- /data - Contains the original raw data, train and test data and target data.
+
 
 # Requirements
 Python 3.11 and above.
